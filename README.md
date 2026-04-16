@@ -1,4 +1,4 @@
-i# Safe Code
+# Safe Code
 
 Projeto feito em haskell para resolver o desafio do dia 1 do advent of code 2025.
 
